@@ -16,6 +16,8 @@ A collection of practical cheat sheets covering Linux system administration, Doc
 | [08-cowrie-troubleshooting.md](08-cowrie-troubleshooting.md) | Cowrie honeypot troubleshooting |
 | [09-disk-docker-storage.md](09-disk-docker-storage.md) | Disk & Docker storage management |
 | [10-git-basics.md](10-git-basics.md) | Git basics |
+| [11-linux-administration.md](11-linux-administration.md) | Linux system administration |
+| [12-ssh.md](12-ssh.md) | SSH — keys, tunnels, hardening, multiplexing |
 
 ## License
 
